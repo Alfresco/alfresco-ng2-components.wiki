@@ -3,5 +3,5 @@
 * Inline Documentation.
 * Sandbox Example.
 * Unit tests.
-* Autaomation tests.
+* Automation tests.
 * Mobile Compatible.
