@@ -33,3 +33,5 @@ Component structure:
        -.editorconfig
        -typings.json
 ***
+
+May you want to use our yeoman generator to create a new component [generator-ng2-alfresco-component](https://github.com/Alfresco/generator-ng2-alfresco-component)
