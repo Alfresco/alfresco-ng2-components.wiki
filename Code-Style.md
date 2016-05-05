@@ -18,6 +18,9 @@ Component structure:
              -example-name.component.spec.ts
              -example-name.component.html
              -example-name.component.css
+          -directives
+             -example-name.directive.ts
+             -example-name.directive.spec.ts
           -models
              -example-name.model.ts
              -example-name.model.spec.ts
