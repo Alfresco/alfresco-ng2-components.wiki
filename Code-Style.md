@@ -1,7 +1,7 @@
 The code style is defined in the tslint.json and .editorconfig files.
 
 conventions:
--private functions must have "private" keyword and named with "_" has suffix.
+-private functions and variables must have "private" keyword and named with "_" has suffix.
 
 Component structure:
 
