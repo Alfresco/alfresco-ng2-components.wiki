@@ -1,5 +1,3 @@
-#Commits
-
 ##Message
 
 * Do your best to give a commit a meaningful name that explains what it contains.
