@@ -4,7 +4,7 @@
 * To make easier understand to wath the change is refering to, remember to put the issue id in you commit.
 ```shell
   # good message
-  git commit -m "#id-coomit Fix upload button"
+  git commit -m "#issue-id Fix upload button"
 
   # bad
   git commit -m "Fix upload button"
