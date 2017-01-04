@@ -4,7 +4,7 @@
 
 ## Introduction
 
-See the following [page](INTRODUCTION.md) for an introduction to the Alfresco Application Development Framework.
+See the following [page](https://github.com/Alfresco/alfresco-ng2-components/blob/master/INTRODUCTION.md) for an introduction to the Alfresco Application Development Framework.
 
 ## Prerequisites
 
