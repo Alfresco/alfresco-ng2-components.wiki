@@ -5,3 +5,4 @@
 * Unit tests.
 * Automation tests.
 * Mobile Compatible.
+* Accessibility
