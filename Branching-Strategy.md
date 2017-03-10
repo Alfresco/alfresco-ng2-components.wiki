@@ -1,0 +1,19 @@
+``` 
+
+                                                                    Release  o-----------------
+                                                                             /
+Master   o------------o-------------------o-------------------o-------------o-------------------
+                       \                   \                 /             /
+                        \          Hotfix    o-------------o              /
+                         \                                   \           /
+     Development          o--------------------o--------------o----o----o-----------------------
+                                                \                 /
+                                                 \               /
+                      New-feature                 o-------------o
+```
+
+New feature branch is created from Development. The name convention followed for feature branch is:
+
+```
+git branch dev-{developerName}-{GitIssuedId}
+```
