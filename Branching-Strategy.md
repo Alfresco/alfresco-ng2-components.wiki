@@ -18,5 +18,5 @@ New feature branch is created from Development. The name convention followed for
 git branch dev-{developerName}-{GitIssuedId}
 ```
 
-Rebase vs Merge:
+### # Rebase vs Merge:
 The convention that we are following in case you want to sync your feature branch with development is to rebase it against development, never merge development into your branch. 
