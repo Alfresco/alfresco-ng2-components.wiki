@@ -1,7 +1,6 @@
 The code style is defined in the tslint.json and .editorconfig files.
 
 conventions:
-- private functions and variables must have "private" keyword and named with "_" has suffix.
 - leave one whitespace character inside of the import statements' curly braces ("**_ES6 import/export braces_**" rule for IntelliJ IDEA)
 - leave one whitespace character after type reference colon ':' ("**_After type reference colon ':'_**" rule for IntelliJ IDEA)
 
