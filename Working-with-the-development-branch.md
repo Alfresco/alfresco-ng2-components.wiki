@@ -16,14 +16,14 @@ This page is a guide to help you use the development branch.
 
 ## Development branch
 
-In order to develop new features or fix bugs you need to create a new branch starting from the Development branch. For more information about the [Branching Strategy refer to this page
+In order to develop new features or fix bugs you need to create a new branch starting from the Development branch. For more information about the Branching Strategy [refer to this page
 ](https://github.com/Alfresco/alfresco-ng2-components/wiki/Branching-Strategy) 
 
 ## Build the Components
 
-The ng2-components are strictly related to the [alfresco-js-api](https://github.com/Alfresco/alfresco-js-api) to understand the relation between those two projects please [refer to this page](https://github.com/Alfresco/alfresco-ng2-components/wiki/Versioning-system-between-components-and-alfresco-js-api).
+The ng2-components are strictly related to the [alfresco-js-api](https://github.com/Alfresco/alfresco-js-api) to understand the relationship between these two projects please [refer to this page](https://github.com/Alfresco/alfresco-ng2-components/wiki/Versioning-system-between-components-and-alfresco-js-api).
 
-To build the ng2-components using the development branch of the  [alfresco-js-api](https://github.com/Alfresco/alfresco-js-api) you can use the following script present in the [scripts folder](https://github.com/Alfresco/alfresco-ng2-components/tree/master/scripts):
+To build the ng2-components using the development branch of the [alfresco-js-api](https://github.com/Alfresco/alfresco-js-api) you can use the following script present in the [scripts folder](https://github.com/Alfresco/alfresco-ng2-components/tree/master/scripts):
 
 ```sh
 ./npm-build-all.sh -gitjsapi development
@@ -33,7 +33,7 @@ This script inside ***npm-build-all.sh*** install the node_modules necessary to 
 
 ### Build single component
 
-You can also build a single component. In order to build it you need to :
+You can also build a single component. In order to build it perform the below :
 
 ```sh
 cd ng2-components/ng2-[COMPONET_TO_BUILD]
@@ -43,7 +43,7 @@ npm run build
 
 ## Test the components 
 
-To run the test on all the ng2-components using the development branch of the  [alfresco-js-api](https://github.com/Alfresco/alfresco-js-api) you can use the following script present in the [scripts folder](https://github.com/Alfresco/alfresco-ng2-components/tree/master/scripts):
+To run the tests on all the ng2-components using the development branch of the  [alfresco-js-api](https://github.com/Alfresco/alfresco-js-api) you can use the following script present in the [scripts folder](https://github.com/Alfresco/alfresco-ng2-components/tree/master/scripts):
 
 ```sh
 ./npm-build-all.sh -t -gitjsapi development
@@ -51,7 +51,7 @@ To run the test on all the ng2-components using the development branch of the  [
 
 ### Test single component
 
-You can also test a single component. In order to build it you need to :
+You can also test a single component. In order to build it perform the below :
 
 ```sh
 cd ng2-components/ng2-[COMPONET_TO_BUILD]
