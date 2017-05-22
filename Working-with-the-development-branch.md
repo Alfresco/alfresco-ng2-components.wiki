@@ -1,4 +1,4 @@
-This page is a guide to help you to use the development branch.
+This page is a guide to help you use the development branch.
 
 - [Anatomy of the project](#anatomy-of-the-project)
 - [Development branch](#development-branch)
@@ -16,7 +16,7 @@ This page is a guide to help you to use the development branch.
 
 ## Development branch
 
-In order to develop new feature or fix a bug you need to create a new branch starting form the Development branch. For more information about the [Branching Strategy refer to this page
+In order to develop new features or fix bugs you need to create a new branch starting from the Development branch. For more information about the [Branching Strategy refer to this page
 ](https://github.com/Alfresco/alfresco-ng2-components/wiki/Branching-Strategy) 
 
 ## Build the Components
