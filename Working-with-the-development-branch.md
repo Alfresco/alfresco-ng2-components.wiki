@@ -54,6 +54,12 @@ To run the tests on all the ng2-components using the development branch of the  
 You can also test a single component. In order to build it perform the below :
 
 ```sh
+./npm-build-all.sh -t "COMPONENT_NAME" -gitjsapi development
+```
+
+or you can 
+
+```sh
 cd ng2-components/ng2-[COMPONET_TO_BUILD]
 npm install
 npm run test
