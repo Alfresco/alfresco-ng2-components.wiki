@@ -1,4 +1,4 @@
-##Message
+## Message
 
 * Do your best to give a commit a meaningful name that explains what it contains.
 * To make easier understand to wath the change is refering to, remember to put the issue id in you commit.
@@ -11,7 +11,7 @@
 
 ```
 
-##Good practice
+## Good practice
 
 * Each commit should be a single logical change. Don't make several logical changes in one commit. For example, if a patch fixes a bug and optimizes the performance of a feature, split it into two separate commits.
 
