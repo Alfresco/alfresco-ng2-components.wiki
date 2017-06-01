@@ -5,7 +5,7 @@ ADF continues delivery release:
 
 - ***Monthly*** stable release in the official https://registry.npmjs.org/ registry changing the MINOR version so 1.5.0, 1.6.0 and..
 - ***Weekly*** beta release in the official https://registry.npmjs.org/ registry using ```1.6.0-beta1,1.6.0-beta2,1.6.0-beta3,1.6.0-beta4``` and the NPM tag @beta (note how to download the beta packages is explained below )
-- ***PR*** alpha release on our http://npm.londonlab.alfresco.me:4873/ registry using ```1.6.0-ISH_KEY``` (ISH_KEY is the key of the git commit relative the PR) and the NPM tag @alpha (note how to download the alpha packages is explained below )
+- ***PR*** alpha release in the official https://registry.npmjs.org/ registry using ```1.6.0-ISH_KEY``` (ISH_KEY is the key of the git commit relative the PR) and the NPM tag @alpha (note how to download the alpha packages is explained below )
    
 
                                                 
@@ -32,13 +32,7 @@ npm install ng2-alfresco-core@beta --save
 ```
 ### Alpha Version
 
-The alpha version are only in our personal npm registry so before to download it you need to switch on our npm registry
-
-```
-npm set registry http://npm.londonlab.alfresco.me:4873/
-```
-
-and after:
+The alpha version are created from any merged PR on development
 
 ```    
 npm install NAME_PACKAGE@alpha --save  
@@ -60,7 +54,7 @@ If you downloaded our repository on your machine and you want update the demo sh
 
 ### Alpha Version
 ```
-./scripts/start.sh -v @alpha -r http://npm.londonlab.alfresco.me:4873/
+./scripts/start.sh -v @alpha
 ``` 
 
 ## What are npm tags 
