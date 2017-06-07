@@ -1,7 +1,7 @@
 # Release strategy
 
 ADF project use the [semantic versioning](http://semver.org/) in combination of tag.
-ADF continues delivery release:
+ADF Continuous delivery (CD) release:
 
 - ***Monthly*** stable release in the official https://registry.npmjs.org/ registry changing the MINOR version so 1.5.0, 1.6.0 and..
 - ***Weekly*** beta release in the official https://registry.npmjs.org/ registry using ```1.6.0-beta1,1.6.0-beta2,1.6.0-beta3,1.6.0-beta4``` and the NPM tag @beta (note how to download the beta packages is explained below )
