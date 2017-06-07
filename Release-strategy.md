@@ -3,9 +3,9 @@
 ADF project use the [semantic versioning](http://semver.org/) in combination of tag.
 ADF Continuous delivery (CD) release:
 
-- ***Monthly*** stable release in the official https://registry.npmjs.org/ registry changing the MINOR version so 1.5.0, 1.6.0 and..
-- ***Weekly*** beta release in the official https://registry.npmjs.org/ registry using ```1.6.0-beta1,1.6.0-beta2,1.6.0-beta3,1.6.0-beta4``` and the NPM tag @beta (note how to download the beta packages is explained below )
-- ***PR*** alpha release in the official https://registry.npmjs.org/ registry using ```1.6.0-ISH_KEY``` (ISH_KEY is the key of the git commit relative the PR) and the NPM tag @alpha (note how to download the alpha packages is explained below )
+- ***Monthly*** stable release changing the MINOR version so 1.5.0, 1.6.0 and..
+- ***Weekly*** beta release using ```1.6.0-beta1,1.6.0-beta2,1.6.0-beta3,1.6.0-beta4``` and the NPM tag @beta (note how to download the beta packages is explained below )
+- ***PR*** alpha release using ```1.6.0-ISH_KEY``` (ISH_KEY is the key of the git commit relative the PR) and the NPM tag @alpha (note how to download the alpha packages is explained below )
    
 
                                                 
