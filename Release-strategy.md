@@ -17,8 +17,6 @@ ADF Continuous delivery (CD) release:
 @alpha    o---o---o---o---o---o---o---o---o---o---o---o---o---o---o---o---o     Any PR accepted on development                         
 ```
 
-By default, npm install download the packages from https://registry.npmjs.org/ registry with latest tag. If you want to download a different tagged packages you need to specify the different tag in this way:
-
 ### Beta Version
 
 Beta version are created weekly 
