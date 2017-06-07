@@ -49,12 +49,14 @@ If you downloaded our repository on your machine and you want update the demo sh
 ### Beta Version
 
 ```
-./scripts/start.sh -v @beta
+./scripts/update-version.sh  -v 1.6.0-beta2
+cd demo-shell-ng2 && npm run clean && npm install
 ``` 
 
 ### Alpha Version
 ```
-./scripts/start.sh -v @alpha
+./scripts/update-version.sh  -v 1.6.0-beta2
+cd demo-shell-ng2 && npm run clean && npm install
 ``` 
 
 ## What are npm tags 
