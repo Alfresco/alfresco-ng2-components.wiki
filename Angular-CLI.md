@@ -25,7 +25,8 @@ You also need installing `@angular/material` and the prerequisites for `ng2-alfr
 
 ```sh
 npm install --save-exact @angular/material@2.0.0-beta.6
-npm install --save alfresco-js-api@beta ng2-alfresco-core@beta ng2-alfresco-datatable@beta
+npm install --save alfresco-js-api@beta ng2-alfresco-core@beta
+npm install --save ng2-alfresco-datatable@beta
 ```
 
 Changes you need to apply to the **.angular-cli.json** file:
