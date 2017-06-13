@@ -2,7 +2,7 @@
 
 This article provides information on using ADF components with the [Angular CLI](https://cli.angular.io/) version 1.1.1 or later. We are going to build an application that is utilising DataTable (`ng2-alfresco-datatable`) component.
 
-**It is assumed you already have basic experience using Angular CLI and underlying configuration files.**
+**It is assumed you already have basic experience using Angular CLI and underlying configuration files. Please also note that the versions of the libraries may change over time.**
 
 ## Preparing the project
 
@@ -19,12 +19,19 @@ Next, add the minimum set of dependencies:
 npm install --save material-design-icons material-design-lite
 npm install --save-exact ng2-translate@5.0.0
 npm install --save-exact rxjs@5.1.0
+npm install --save-exact @angular/material@2.0.0-beta.6
 ```
 
-You also need installing `@angular/material` and the prerequisites for `ng2-alfresco-datatable`:  
+Now you can install `ng2-alfresco-datatable` and ADF prerequisites:
 
 ```sh
-npm install --save-exact @angular/material@2.0.0-beta.6
+npm install --save alfresco-js-api ng2-alfresco-core
+npm install --save ng2-alfresco-datatable
+```
+
+If you are using the **beta** channel please refer to the following script:
+
+```sh
 npm install --save alfresco-js-api@beta ng2-alfresco-core@beta
 npm install --save ng2-alfresco-datatable@beta
 ```
