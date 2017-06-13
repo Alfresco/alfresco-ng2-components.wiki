@@ -122,3 +122,17 @@ ng serve --open
 ```
 
 The command above automatically launches your default system browser once application gets compiled.
+
+## Troubleshooting
+
+If you have an error related to `require` keyword:
+
+```sh
+adf-app/node_modules/ng2-alfresco-datatable/src/data/object-datatable-adapter.ts (154,16): Cannot find name 'require'.
+```
+
+Upgrade the `ng2-alfresco-datatable` dependency (1.6.0-beta6 or later) or edit the corresponding file and add the following line at the beginning:
+
+```ts
+declare var require: any;
+```
