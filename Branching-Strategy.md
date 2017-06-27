@@ -15,7 +15,7 @@ Master   o------------o-------------------o-------------------o-------------o---
 New feature branch is created from Development. The name convention followed for feature branch is:
 
 ```
-git branch dev-{developerName}-{GitIssuedId}
+git branch dev-{developerName}-{GitIssuedId/JiraIssueId}
 ```
 
 ### # Rebase vs Merge:
