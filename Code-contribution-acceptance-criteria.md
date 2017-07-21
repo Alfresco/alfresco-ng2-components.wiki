@@ -1,8 +1,10 @@
 # **How to contribute**
+
 Fork our repository and submit a pull request when you feel ready to have a review with us.
 To be considered the Travis build has to be green and all our automation test has to run without regression. 
  
-#**Create a new component**
+# **Create a new component**
+
 If you want to add a new component to our repository make sure you start from our generator:
 
 https://github.com/Alfresco/generator-ng2-alfresco-component
@@ -10,7 +12,7 @@ https://github.com/Alfresco/generator-ng2-alfresco-component
 This will make sure we use the same hierarchy, tools, versions, code style and naming conventions. To know more how it works please refer to the documentation inside the project.
 
 
-#**Contribute to the existing code base**
+# **Contribute to the existing code base**
 
 What are we reviewing for?
 
@@ -24,6 +26,6 @@ What are we reviewing for?
 * **Demo**: Each component has his own demo, please update it accordingly with your changes.
 
 
-#**How long will take to be reviewed my contribution?**
+# **How long will take to be reviewed my contribution?**
 
 The time necessary for a code review will vary, smaller changes may be reviewed within days, while larger changes may take more.
