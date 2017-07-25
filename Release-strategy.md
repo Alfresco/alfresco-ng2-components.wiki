@@ -1,11 +1,11 @@
 # Release strategy
 
-ADF project use the [semantic versioning](http://semver.org/) in combination of tag.
+ADF project uses the [semantic versioning](http://semver.org/) in combination of tags.
 ADF Continuous delivery (CD) release:
 
-- ***Monthly*** stable release changing the MINOR version so 1.5.0, 1.6.0 and..
-- ***Weekly*** beta release using ```1.6.0-beta1,1.6.0-beta2,1.6.0-beta3,1.6.0-beta4``` and the NPM tag @beta (note how to download the beta packages is explained below )
-- ***PR*** alpha release using ```1.6.0-ISH_KEY``` (ISH_KEY is the key of the git commit relative the PR) and the NPM tag @alpha (note how to download the alpha packages is explained below )
+- ***Monthly*** stable release changing the MINOR version so 1.5.0, 1.6.0 and so on
+- ***Weekly*** beta release using ```1.6.0-beta1,1.6.0-beta2,1.6.0-beta3,1.6.0-beta4``` and the NPM tag @beta (note how to download the beta packages is explained below)
+- ***PR*** alpha release using ```1.6.0-ISH_KEY``` (ISH_KEY is the key of the git commit relative to the PR) and the NPM tag @alpha (note how to download the alpha packages is explained below)
    
 
                                                 
@@ -19,30 +19,30 @@ ADF Continuous delivery (CD) release:
 
 ### Beta Version
 
-Beta version are created weekly 
+Beta versions are created weekly 
 
 ```    
 npm install NAME_PACKAGE@beta --save  
 
-pratical example
+example:
                                                                       
 npm install ng2-alfresco-core@beta --save  
 ```
 ### Alpha Version
 
-The alpha version are created from any merged PR on development
+The alpha versions are created from any PR merged on development
 
 ```    
 npm install NAME_PACKAGE@alpha --save  
 
-pratical example
+example:
                                                                          
 npm install ng2-alfresco-core@alpha --save  
 ```
 
 ## Cloned repository
 
-If you downloaded our repository on your machine and you want update the demo shell to the @alpha or @beta you can use the the script :
+If you downloaded our repository on your machine and you want to update the demo shell to the @alpha or @beta you can use the script :
 
 ### Beta Version
 
