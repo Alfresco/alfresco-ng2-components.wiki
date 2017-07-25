@@ -5,13 +5,13 @@ The [**alfresco-js-api**](https://github.com/Alfresco/alfresco-js-api) follow th
 This means that any version of the **alfresco-ng2-components** works with the corresponding version of the **alfresco-js-api** and they are released at the same time.
 
 
-Fo example if you are using **alfresco-ng2-components**  1.4.0 you should use the same  **alfresco-js-api** 1.4.0 version
+For example if you are using **alfresco-ng2-components**  1.4.0 you should use the same  **alfresco-js-api** 1.4.0 version
 
 # Patch
 
-Patch can be released independently between **alfresco-ng2-components** and **alfresco-js-api** 
+Patches can be released independently between **alfresco-ng2-components** and **alfresco-js-api** 
 
-This means if you are using npm that you can safely use the tilde ~ wildcard
+This means that if you are using npm you can safely use the tilde ~ wildcard
 
 Patch releases: ~1.4.0 
 
