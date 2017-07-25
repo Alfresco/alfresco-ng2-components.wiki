@@ -1,7 +1,7 @@
 ## Message
 
-* Do your best to give a commit a meaningful name that explains what it contains.
-* To make easier understand to wath the change is refering to, remember to put the issue id in you commit.
+* Do your best to give your commit a meaningful name that explains what it contains.
+* To make it easier to understand what the change is referring to, remember to put the issue id in your commit message.
 ```shell
   # good message
   git commit -m "#issue-id Fix upload button"
