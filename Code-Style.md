@@ -31,3 +31,7 @@ The code style is defined in the tslint.json and .editorconfig files.
 * All the style class has to start with ADF- prefix
 
 May you want to use our yeoman generator to create a new component [generator-ng2-alfresco-component](https://github.com/Alfresco/generator-ng2-alfresco-component)
+
+## Test
+
+* Class selector in all the test is not suggested. Element ID is preferred
