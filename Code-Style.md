@@ -4,6 +4,7 @@ The code style is defined in the tslint.json and .editorconfig files.
 
 * Do name events without the prefix on.
 * Do name event handler methods with the prefix on followed by the event name
+* Do name events in camelcase.
 * All event names should be verbs and use the present tense. For example, cancel instead of canceled
 
 ## Whitespaces
