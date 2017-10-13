@@ -7,6 +7,10 @@ The code style is defined in the tslint.json and .editorconfig files.
 * Do name events in camelcase.
 * All event names should be verbs and use the present tense. For example, cancel instead of canceled
 
+#  inputs and outputs
+* Avoid aliasing inputs and outputs
+* Do name in camelcase.
+
 ## Whitespaces
 
 * leave one whitespace character inside of the import statements' curly braces ("**_ES6 import/export braces_**" rule for IntelliJ IDEA)
@@ -31,8 +35,17 @@ The code style is defined in the tslint.json and .editorconfig files.
 * CSS files are deprecated in the project use only scss
 * All the style class has to start with ADF- prefix
 
-May you want to use our yeoman generator to create a new component [generator-ng2-alfresco-component](https://github.com/Alfresco/generator-ng2-alfresco-component)
+#General 
+
+* Extract templates and styles to their own files
 
 ## Test
 
 * Class selector in all the test is not suggested. Element ID is preferred
+
+More other styling rules to be cosidered as good to use are referenced here:
+[https://angular.io/guide/styleguide](Angular style guide)
+
+May you want to use our yeoman generator to create a new component [generator-ng2-alfresco-component](https://github.com/Alfresco/generator-ng2-alfresco-component)
+
+
