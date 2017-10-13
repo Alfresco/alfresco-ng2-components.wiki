@@ -35,7 +35,7 @@ The code style is defined in the tslint.json and .editorconfig files.
 * CSS files are deprecated in the project use only scss
 * All the style class has to start with ADF- prefix
 
-#General 
+# General 
 
 * Extract templates and styles to their own files
 
