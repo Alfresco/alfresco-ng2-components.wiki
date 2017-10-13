@@ -43,9 +43,8 @@ The code style is defined in the tslint.json and .editorconfig files.
 
 * Class selector in all the test is not suggested. Element ID is preferred
 
-More other styling rules to be cosidered as good to use are referenced here:
-[https://angular.io/guide/styleguide](Angular style guide)
+More other styling rules to be cosidered as good to use are referenced here: [Angular style guide](https://angular.io/guide/styleguide)
 
-May you want to use our yeoman generator to create a new component [generator-ng2-alfresco-component](https://github.com/Alfresco/generator-ng2-alfresco-component)
+May you want to use our yeoman generator to create a new component [Component generator](https://github.com/Alfresco/generator-ng2-alfresco-component)
 
 
