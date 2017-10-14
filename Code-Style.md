@@ -7,7 +7,7 @@ The code style is defined in the tslint.json and .editorconfig files.
 * Do name events in camelcase.
 * All event names should be verbs and use the present tense. For example, cancel instead of canceled
 
-#  inputs and outputs
+## inputs and outputs
 * Avoid aliasing inputs and outputs
 * Do name in camelcase.
 
@@ -35,7 +35,12 @@ The code style is defined in the tslint.json and .editorconfig files.
 * CSS files are deprecated in the project use only scss
 * All the style class has to start with ADF- prefix
 
-# General 
+## i18n files
+
+* All the keys has to be uppercase and separated with underscore example : CAPITALIZED_WITH_UNDERSCORES
+* Not use concatenated keys
+
+## General 
 
 * Extract templates and styles to their own files
 
