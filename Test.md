@@ -10,8 +10,8 @@ Following names are examples on how you should title a test:
 
 ## Isolated unit tests and TestBed
 
-* You should write isolated unit tests for pipes and services.
-* You should use the Angular testing utilities include the TestBed class and several helper functions from @angular/core/testing for  components 
+* You should write isolated unit tests for ** pipes and services.**
+* You should use the Angular testing utilities include the TestBed class and several helper functions from @angular/core/testing for ** components **
 
 ## Bad test practices 
 
