@@ -10,8 +10,8 @@ This page is a guide to help you use the development branch.
 
 | Name | Description |
 | --- | --- |
-|  :file_folder: [demo-shell-ng2](https://github.com/Alfresco/alfresco-ng2-components/tree/master/demo-shell-ng2) |  Demo project mainly used to test components| 
-|  :file_folder: [ng2-components](https://github.com/Alfresco/alfresco-ng2-components/tree/master/ng2-components) |  Components folder. All the ADF components are here| 
+|  :file_folder: [demo-shell](https://github.com/Alfresco/alfresco-ng2-components/tree/master/demo-shell) |  Demo project mainly used to test components| 
+|  :file_folder: [lib](https://github.com/Alfresco/alfresco-ng2-components/tree/master/lib) |  Components folder. All the ADF components are here| 
 |  :file_folder: [scripts](https://github.com/Alfresco/alfresco-ng2-components/tree/master/scripts)        |  Scripts that will help you develop ADF - [go to this page for more information]| (https://github.com/Alfresco/alfresco-ng2-components/blob/master/scripts/README.md)| 
 
 ## Development branch
