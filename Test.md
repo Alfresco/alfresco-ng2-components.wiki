@@ -1,6 +1,6 @@
 ## Test Naming convetion
 
-In ADF we choose to writeBe havior Driven Development (BDD) tests are written in a non-technical language that everyone can understand. 
+In ADF we choose to write Behavior Driven Development (BDD) tests are written in a non-technical language that everyone can understand. 
 Following names are examples on how you should title a test:
 
 * Should_ExpectedBehavior_When_StateUnderTest
