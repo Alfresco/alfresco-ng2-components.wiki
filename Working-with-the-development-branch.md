@@ -57,14 +57,6 @@ You can also test a single component. In order to build it perform the below :
 ./npm-build-all.sh -t "COMPONENT_NAME" -gitjsapi development
 ```
 
-or you can 
-
-```sh
-cd ng2-components/ng2-[COMPONENT_TO_BUILD]
-npm install
-npm run test
-```
-
 ## Start the demo-shell
 
 To run the demo-shell using the development branch of the  [alfresco-js-api](https://github.com/Alfresco/alfresco-js-api) you can use the following script present in the [scripts folder](https://github.com/Alfresco/alfresco-ng2-components/tree/master/scripts):
