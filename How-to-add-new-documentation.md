@@ -20,7 +20,7 @@ the component using level 3 sections within the Details section.
 3. (Optional) Add a metadata section to the page (see [Adding metadata](#adding-metadata) below). 
 
 4. Save the file in the appropriate subfolder within the `docs` folder (so if you've added a component to the core
-then place the doc file in the `core` subfolder, etc).
+library then place the doc file in the `core` subfolder, etc).
 
 5. (Optional) Rebuild the index pages (see [Rebuilding the index](#rebuilding-the-index) below).
 
