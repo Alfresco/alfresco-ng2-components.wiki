@@ -4,5 +4,3 @@
 * Sandbox Example.
 * Unit tests.
 * Automation tests.
-* Mobile Compatible.
-* Accessibility
