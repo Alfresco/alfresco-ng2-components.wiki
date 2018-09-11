@@ -47,8 +47,9 @@ Note that if you run
 
 ## Enhance Markdown File
 
-If you add new properties and you want e enhance Markdown file you can use 
-npm run docbuild -- -p enhance docs/<lib-folder>/<doc-file>`
+If you add new properties and you want e enhance Markdown file you can use
+
+`npm run docbuild -- -p enhance docs/<lib-folder>/<doc-file>`
 
 ## Adding metadata
 
