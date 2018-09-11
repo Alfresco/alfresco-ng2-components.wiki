@@ -45,6 +45,11 @@ Note that if you run
 
 ...without the path parameter then *all* doc files will be updated.
 
+## Enhance Markdown File
+
+If you add new properties and you want e enhance Markdown file you can use 
+npm run docbuild -- -p enhance docs/<lib-folder>/<doc-file>`
+
 ## Adding metadata
 
 We use metadata in the doc files to track several useful items of information. The metadata appears in a section at the top of the Markdown file, surrounded by "---" markers:
