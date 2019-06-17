@@ -26,7 +26,7 @@ npm install NAME_PACKAGE@beta --save
 
 example:
                                                                       
-npm install ng2-alfresco-core@beta --save  
+npm install @alfresco/adf-core@beta --save  
 ```
 ### Alpha Version
 
@@ -37,7 +37,7 @@ npm install NAME_PACKAGE@alpha --save
 
 example:
                                                                          
-npm install ng2-alfresco-core@alpha --save  
+npm install @alfresco/adf-core@alpha --save  
 ```
 
 ## Cloned repository
@@ -47,14 +47,14 @@ If you downloaded our repository on your machine and you want to update the demo
 ### Beta Version
 
 ```
-./scripts/update-version.sh  -v 1.6.0-beta2
-cd demo-shell-ng2 && npm run clean && npm install
+./scripts/update-version.sh  -v 3.2.0-beta2
+npm install
 ``` 
 
 ### Alpha Version
 ```
-./scripts/update-version.sh  -v 1.6.0-beta2
-cd demo-shell-ng2 && npm run clean && npm install
+./scripts/update-version.sh  -v 3.2.0-beta2
+npm install
 ``` 
 
 ## What are npm tags 
